@@ -1,4 +1,3 @@
-## Docker
 [from: https://decal.ocf.berkeley.edu/archives/2018-fall/labs/a11]
 
 This exercise is designed to give you some hands-on experience with Docker! By the end of this assignment, you should be able to:
