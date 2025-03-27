@@ -2,7 +2,7 @@
 - link to the code: [Physics-Informed Variational State-Space Gaussian Processes](https://github.com/ohamelijnck/physs_gp)
 - linke to the baseline code: [AutoIP: A United Framework to Integrate Physics into Gaussian Processes](https://github.com/long-da/A-United-Framework-to-Integrate-Physics-into-Gaussian-Processes)
 
-### experiments to reproduce
+## Experiments to reproduce
 
 Table 1
 
@@ -43,12 +43,12 @@ Table 3, Fig 3
     - RMSE
     - NLPD
 
-### experiments to add
+## Experiments to add
 
 - AutoIP and PHYSS-GP on non-linear pendulum problem with incomplete form of differential equation
 - real dataset on PDE with unknown source function
 
-### milestones
+## Milestones
 
 - [ ] navigate the PHYSS code and get models working, contact the author if any difficulty
 - [ ] for each of the experiment to reproduce
@@ -58,7 +58,7 @@ Table 3, Fig 3
 - [ ] run new experiments
 - [ ] write the report
 
-### initial review of the paper
+## Initial review of the paper
 
 The papar proposed a state-space Gaussian process that can incorporate physics (inductive bias in the form of differential equations) when modelling temporal and spatial data. The state-space representation results in a linear complexity in temporal dimension and the use of spatial inducing points further reduces the cubic spatial computational costs to linear, making the model a practical tool for problems that are structured in time and space.
 
