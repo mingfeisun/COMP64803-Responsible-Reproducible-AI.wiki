@@ -8,8 +8,8 @@
 * [human_seg](https://www.dropbox.com/scl/fi/r04ahap6vhuwzkjj9mpwk/?rlkey=dyjwx6ehxmarvtrzl6atvs9mz&e=1)
 
 ## Milestones
-- [ ] Get access to ScanNet
-- [ ] Get access to S3DIS
+- [X] Get access to ScanNet
+- [X] Get access to S3DIS
 - [ ] Setup model environment
 - [ ] Reproduce ScanNet experiment
 - [ ] Reproduce ScanNet200 experiment
