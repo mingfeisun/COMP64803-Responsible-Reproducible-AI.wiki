@@ -1,10 +1,5 @@
-## General
-
-Paper: https://arxiv.org/abs/2409.13876
-
-Code: https://github.com/ohamelijnck/physs_gp/tree/main
-
 ## Reproducibility Plan
+
 
 1. Install python package from paper code.
 2. Install python package for baseline (https://github.com/long-da/A-United-Framework-to-Integrate-Physics-into-Gaussian-Processes).
