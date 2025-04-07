@@ -1,4 +1,5 @@
 Paper: https://openreview.net/pdf?id=c8P9NQVtmnO
+
 Code: https://github.com/neuraloperator/neuraloperator
 
 I will reproduce the numerical experiments in section 5 on Burger's Equation, Darcy Flow, and Navier-Stokes and understand how they implemented the theory of the paper in the code.
