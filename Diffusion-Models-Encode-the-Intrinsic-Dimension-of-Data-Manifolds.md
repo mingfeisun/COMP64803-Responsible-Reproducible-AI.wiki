@@ -29,6 +29,8 @@
 
 * Hyperparameters like the number of score vectors or the sampling time are not properly researched. The paper mentions that these parameters are important for the results found, but no results are given as to how sensitive the algorithm is to them.
 * At first glance, we are only given the hyperparameters for the auto-encoder used in the MNIST and synthetic image data, but not for the diffusion models used in the other given results.
+* The underlying algorithms and theory are very well explained and easy to understand.
+* The method introduced in the paper is evaluated on many datasets, with comparisons to other common methods that measure intrinsic dimensionality.
 
 #### **Code:**
 
