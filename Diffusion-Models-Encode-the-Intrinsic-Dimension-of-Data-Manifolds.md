@@ -25,3 +25,14 @@
 
 ## **Initial Critiques of Paper/Code**
 
+#### **Paper:**
+
+* Hyperparameters like the number of score vectors or the sampling time are not properly researched. The paper mentions that these parameters are important for the results found, but no results are given as to how sensitive the algorithm is to them.
+* At first glance, we are only given the hyperparameters for the auto-encoder used in the MNIST and synthetic image data, but not for the diffusion models used in the other given results.
+
+#### **Code:**
+
+* GitHub page has too many files, it is initially hard to tell what sections are necessary to recreate paper. 
+* No Python version is given in the GitHub or in the paper, which makes it less reproducible.
+* The req.txt file is also similarly bloated, a separate branch with only the files and requirements necessary to recreate paper results would make it easier.
+* The ReadMe is easy to understand, and in a more slim version of the code would make reproducibility very easy. 
