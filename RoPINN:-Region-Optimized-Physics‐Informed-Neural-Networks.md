@@ -37,7 +37,10 @@ Try different backbones to measure against such as FLS, KAN, PINNsFormer.
 
 # Timeline
 
-by April 20: Environment setup + test 1D-Reaction baseline and RoPINN
-by April 27: Run and compare 1D-Wave results
-by end of May: Analysis, visualisations
-by end of June: Report writing
+**by April 20**: Environment setup + test 1D-Reaction baseline and RoPINN
+
+**by April 27**: Run and compare 1D-Wave results
+
+**by end of May**: Analysis, visualisations
+
+**by end of June**: Report writing
