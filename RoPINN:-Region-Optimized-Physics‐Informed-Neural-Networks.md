@@ -16,12 +16,15 @@ Reproduce and compare results between RoPINN and traditional point-based PINNs f
 
 ###  Experiments To Run
 Use provided bash scripts from the official repo (https://github.com/thuml/RoPINN/tree/main):
+
 ```bash
 bash scripts/1d_reaction_point.sh    # Baseline PINN
 bash scripts/1d_reaction_region.sh   # RoPINN
 
 bash scripts/1d_wave_point.sh        # Baseline PINN
-bash scripts/1d_wave_region.sh       # RoPINN ```
+bash scripts/1d_wave_region.sh       # RoPINN 
+```
+
 
 ### Metrics to compare
 - Final relative MAE and MSE
