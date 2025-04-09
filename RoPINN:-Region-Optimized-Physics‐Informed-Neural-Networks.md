@@ -22,7 +22,7 @@ bash scripts/1d_reaction_region.sh   # RoPINN
 
 bash scripts/1d_wave_point.sh        # Baseline PINN
 bash scripts/1d_wave_region.sh       # RoPINN
-```bash
+'''
 
 ### Metrics to compare
 - Final relative MAE and MSE
